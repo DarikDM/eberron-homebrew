@@ -1,0 +1,1056 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "SawtoothGang",
+				"abbreviation": "STG",
+				"full": "The Sawtooth Gang",
+				"version": "1.0.0",
+				"authors": [
+					"Darik"
+				],
+				"convertedBy": [
+					"Darik"
+				],
+				"color": "b5362b",
+				"url": "https://github.com/DarikDM/eberron-homebrew"
+			}
+		],
+		"dateAdded": 1796738455,
+		"dateLastModified": 1796738455,
+		"edition": "one"
+	},
+	"monster": [
+		{
+			"name": "Kethrak \"the Colonel\" (Early)",
+			"source": "SawtoothGang",
+			"page": 0,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"goblinoid"
+				]
+			},
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 17,
+					"from": [
+						"{@item splint armor|XPHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 39,
+				"formula": "6d8 + 12"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"initiative": {
+				"proficiency": 1
+			},
+			"str": 16,
+			"dex": 14,
+			"con": 14,
+			"int": 14,
+			"wis": 12,
+			"cha": 12,
+			"save": {
+				"str": "+5",
+				"con": "+4"
+			},
+			"skill": {
+				"athletics": "+5",
+				"history": "+4",
+				"insight": "+3",
+				"perception": "+3"
+			},
+			"senses": [
+				"Darkvision 60 ft."
+			],
+			"passive": 13,
+			"languages": [
+				"Common",
+				"Goblin"
+			],
+			"cr": "1",
+			"trait": [
+				{
+					"name": "Fortune of the Many",
+					"entries": [
+						"When Kethrak misses with an attack roll or fails an ability check or saving throw, he adds 1 to the roll for each ally he can see within 30 feet of himself (maximum +3)."
+					]
+				},
+				{
+					"name": "Prepared Ground",
+					"entries": [
+						"In a fight where Kethrak chose the battlefield, he can't be {@status Surprised|XPHB}, and he and his allies have {@variantrule Advantage|XPHB} on Initiative rolls."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Longsword",
+					"entries": [
+						"{@atkr m} {@hit 5}, reach 5 ft. {@h}8 ({@damage 1d10 + 3}) Slashing damage."
+					]
+				},
+				{
+					"name": "Heavy Crossbow",
+					"entries": [
+						"{@atkr r} {@hit 4}, range 100/400 ft. {@h}7 ({@damage 1d10 + 2}) Piercing damage."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Commander's Strike",
+					"entries": [
+						"One ally within 30 feet of Kethrak that can see or hear him uses its Reaction to make one weapon attack."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Planned Withdrawal",
+					"entries": [
+						"{@actTrigger} Kethrak takes damage while {@status Bloodied|XPHB}. {@actResponse} He moves up to his Speed without provoking {@action Opportunity Attack|XPHB|Opportunity Attacks}, along an escape route he scouted before the fight."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/tokens/kethrak-early.png"
+			},
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/art/kethrak.webp"
+						}
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Kethrak \"the Colonel\" (Veteran)",
+			"source": "SawtoothGang",
+			"page": 0,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"goblinoid"
+				]
+			},
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 18,
+					"from": [
+						"{@item plate armor|XPHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 75,
+				"formula": "10d8 + 30"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"initiative": {
+				"proficiency": 2
+			},
+			"str": 18,
+			"dex": 14,
+			"con": 16,
+			"int": 16,
+			"wis": 13,
+			"cha": 14,
+			"save": {
+				"str": "+6",
+				"con": "+5"
+			},
+			"skill": {
+				"athletics": "+6",
+				"history": "+5",
+				"insight": "+3",
+				"intimidation": "+4",
+				"perception": "+3"
+			},
+			"senses": [
+				"Darkvision 60 ft."
+			],
+			"passive": 13,
+			"languages": [
+				"Common",
+				"Goblin"
+			],
+			"cr": "4",
+			"trait": [
+				{
+					"name": "Fortune of the Many",
+					"entries": [
+						"When Kethrak misses with an attack roll or fails an ability check or saving throw, he adds 1 to the roll for each ally he can see within 30 feet of himself (maximum +3)."
+					]
+				},
+				{
+					"name": "Prepared Ground",
+					"entries": [
+						"In a fight where Kethrak chose the battlefield, he can't be {@status Surprised|XPHB}, and he and his allies have {@variantrule Advantage|XPHB} on Initiative rolls."
+					]
+				},
+				{
+					"name": "Combat Superiority",
+					"entries": [
+						"Once per turn, when Kethrak hits a creature with a weapon attack, the attack deals an extra 4 ({@damage 1d8}) damage and he applies one of the following maneuvers ({@dc 14}):",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"name": "Trip",
+									"entries": [
+										"A Large or smaller target makes a Strength saving throw or has the {@condition Prone|XPHB} condition."
+									]
+								},
+								{
+									"type": "item",
+									"name": "Menacing",
+									"entries": [
+										"The target makes a Wisdom saving throw or has the {@condition Frightened|XPHB} condition until the end of Kethrak's next turn."
+									]
+								},
+								{
+									"type": "item",
+									"name": "Disarming",
+									"entries": [
+										"The target makes a Strength saving throw or drops one item of Kethrak's choice that it is holding."
+									]
+								}
+							]
+						}
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Kethrak makes two attacks, using Longsword or Heavy Crossbow in any combination."
+					]
+				},
+				{
+					"name": "Longsword",
+					"entries": [
+						"{@atkr m} {@hit 6}, reach 5 ft. {@h}9 ({@damage 1d10 + 4}) Slashing damage."
+					]
+				},
+				{
+					"name": "Heavy Crossbow",
+					"entries": [
+						"{@atkr r} {@hit 4}, range 100/400 ft. {@h}7 ({@damage 1d10 + 2}) Piercing damage."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Commander's Strike",
+					"entries": [
+						"One ally within 30 feet of Kethrak that can see or hear him uses its Reaction to make one weapon attack. On a hit, the attack deals an extra 4 ({@damage 1d8}) damage."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Planned Withdrawal",
+					"entries": [
+						"{@actTrigger} Kethrak takes damage while {@status Bloodied|XPHB}. {@actResponse} He moves up to his Speed without provoking {@action Opportunity Attack|XPHB|Opportunity Attacks}, along an escape route he scouted before the fight."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/tokens/kethrak-veteran.png"
+			},
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/art/kethrak.webp"
+						}
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Brannock \"Timber\" Hale (Early)",
+			"source": "SawtoothGang",
+			"page": 0,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"shifter"
+				]
+			},
+			"alignment": [
+				"C",
+				"N"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"Unarmored Defense"
+					]
+				}
+			],
+			"hp": {
+				"average": 37,
+				"formula": "5d8 + 15"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"str": 17,
+			"dex": 14,
+			"con": 16,
+			"int": 8,
+			"wis": 12,
+			"cha": 10,
+			"save": {
+				"str": "+5",
+				"con": "+5"
+			},
+			"skill": {
+				"athletics": "+5",
+				"intimidation": "+2",
+				"survival": "+3"
+			},
+			"senses": [
+				"Darkvision 60 ft."
+			],
+			"passive": 11,
+			"languages": [
+				"Common"
+			],
+			"cr": "1",
+			"trait": [
+				{
+					"name": "Bloodrage",
+					"entries": [
+						"While {@status Bloodied|XPHB}, Timber shifts into his beasthide form: his AC increases by 1, he has {@variantrule Resistance|XPHB} to Bludgeoning, Piercing, and Slashing damage, his Strength-based attacks deal an extra 2 damage, and he has {@variantrule Advantage|XPHB} on Strength checks and Strength saving throws."
+					]
+				},
+				{
+					"name": "Felling Blow",
+					"entries": [
+						"Once per turn, when Timber hits a Large or smaller creature with his Greataxe, the target makes a {@dc 13} Strength saving throw. On a failed save, Timber pushes it up to 10 feet straight away from him or gives it the {@condition Prone|XPHB} condition."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Greataxe",
+					"entries": [
+						"{@atkr m} {@hit 5}, reach 5 ft. {@h}9 ({@damage 1d12 + 3}) Slashing damage."
+					]
+				},
+				{
+					"name": "Handaxe",
+					"entries": [
+						"{@atkr m,r} {@hit 5}, reach 5 ft. or range 20/60 ft. {@h}6 ({@damage 1d6 + 3}) Slashing damage."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Reckless Charge",
+					"entries": [
+						"Timber moves up to his Speed straight toward an enemy. He has {@variantrule Advantage|XPHB} on his next attack roll this turn, and attack rolls against him have {@variantrule Advantage|XPHB} until the start of his next turn."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/tokens/timber-early.png"
+			},
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/art/timber.webp"
+						}
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Brannock \"Timber\" Hale (Veteran)",
+			"source": "SawtoothGang",
+			"page": 0,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"shifter"
+				]
+			},
+			"alignment": [
+				"C",
+				"N"
+			],
+			"ac": [
+				{
+					"ac": 16,
+					"from": [
+						"Unarmored Defense"
+					]
+				}
+			],
+			"hp": {
+				"average": 85,
+				"formula": "10d8 + 40"
+			},
+			"speed": {
+				"walk": 40
+			},
+			"str": 19,
+			"dex": 14,
+			"con": 18,
+			"int": 8,
+			"wis": 12,
+			"cha": 10,
+			"save": {
+				"str": "+6",
+				"con": "+6"
+			},
+			"skill": {
+				"athletics": "+6",
+				"intimidation": "+2",
+				"survival": "+3"
+			},
+			"senses": [
+				"Darkvision 60 ft."
+			],
+			"passive": 11,
+			"languages": [
+				"Common"
+			],
+			"cr": "3",
+			"trait": [
+				{
+					"name": "Bloodrage",
+					"entries": [
+						"While {@status Bloodied|XPHB}, Timber shifts into his beasthide form: his AC increases by 1, he has {@variantrule Resistance|XPHB} to Bludgeoning, Piercing, and Slashing damage, his Strength-based attacks deal an extra 2 damage, and he has {@variantrule Advantage|XPHB} on Strength checks and Strength saving throws."
+					]
+				},
+				{
+					"name": "Felling Blow",
+					"entries": [
+						"Once per turn, when Timber hits a Large or smaller creature with his Greataxe, the target makes a {@dc 14} Strength saving throw. On a failed save, Timber pushes it up to 10 feet straight away from him or gives it the {@condition Prone|XPHB} condition."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Timber makes two Greataxe attacks."
+					]
+				},
+				{
+					"name": "Greataxe",
+					"entries": [
+						"{@atkr m} {@hit 6}, reach 5 ft. {@h}10 ({@damage 1d12 + 4}) Slashing damage."
+					]
+				},
+				{
+					"name": "Timber! {@recharge 5}",
+					"entries": [
+						"Timber hacks through a tree, post, wagon, or bridge support within 5 feet of himself, and it crashes down in a 30-foot-long, 10-foot-wide {@variantrule Line [Area of Effect]|XPHB|Line} in a direction he chooses. {@actSave dex} {@dc 14}, each creature in the Line. {@actSaveFail} 22 ({@damage 4d10}) Bludgeoning damage, and the target has the {@condition Prone|XPHB} condition. {@actSaveSuccess} Half damage only. The Line becomes {@variantrule Difficult Terrain|XPHB}; a felled support can drop a bridge or block the tracks."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Reckless Charge",
+					"entries": [
+						"Timber moves up to his Speed straight toward an enemy. He has {@variantrule Advantage|XPHB} on his next attack roll this turn, and attack rolls against him have {@variantrule Advantage|XPHB} until the start of his next turn."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/tokens/timber-veteran.png"
+			},
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/art/timber.webp"
+						}
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Lisette \"Velvet\" Vane (Early)",
+			"source": "SawtoothGang",
+			"page": 0,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"dhampir"
+				]
+			},
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				13
+			],
+			"hp": {
+				"average": 33,
+				"formula": "6d8 + 6"
+			},
+			"speed": {
+				"walk": 35,
+				"climb": 35
+			},
+			"str": 8,
+			"dex": 16,
+			"con": 12,
+			"int": 12,
+			"wis": 13,
+			"cha": 17,
+			"save": {
+				"con": "+3",
+				"cha": "+5"
+			},
+			"skill": {
+				"deception": "+7",
+				"insight": "+3",
+				"persuasion": "+5",
+				"sleight of hand": "+5",
+				"stealth": "+5"
+			},
+			"senses": [
+				"Darkvision 60 ft."
+			],
+			"passive": 11,
+			"languages": [
+				"Common",
+				"Elvish",
+				"Thieves' cant"
+			],
+			"cr": "1",
+			"trait": [
+				{
+					"name": "Spider Climb",
+					"entries": [
+						"Velvet can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+					]
+				},
+				{
+					"name": "Readied Magic (Nemesis Sorcery)",
+					"entries": [
+						"When Velvet takes the {@action Ready|XPHB} action to ready a spell or a Hexbolt, she has {@variantrule Advantage|XPHB} on saving throws and ability checks until the start of her next turn, and when the trigger occurs she releases it without using her Reaction (so she still has Shield available). Holding a readied spell requires {@status Concentration|XPHB} as normal."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Hexbolt",
+					"entries": [
+						"{@atkr r} {@hit 5}, range 120 ft. {@h}8 ({@damage 1d10 + 3}) Necrotic damage. She fires it from a wand of black glass."
+					]
+				},
+				{
+					"name": "Vampiric Bite",
+					"entries": [
+						"{@atkr m} {@hit 5}, reach 5 ft. {@h}5 ({@damage 1d4 + 3}) Piercing damage plus 3 ({@damage 1d6}) Necrotic damage, and Velvet regains Hit Points equal to the Necrotic damage dealt."
+					]
+				}
+			],
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Velvet casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 13}):"
+					],
+					"will": [
+						"{@spell Disguise Self|XPHB}",
+						"{@spell Mage Hand|XPHB}",
+						"{@spell Minor Illusion|XPHB}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell Charm Person|XPHB}",
+							"{@spell Compelled Duel|XPHB}",
+							"{@spell Mirror Image|XPHB}"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"bonus": [
+				{
+					"name": "Vanishing Step {@recharge 5}",
+					"entries": [
+						"Velvet teleports up to 30 feet to an unoccupied space she can see."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Shield",
+					"entries": [
+						"{@actTrigger} Velvet is hit by an attack roll. {@actResponse} A pane of force flares from her wand: she adds 3 to her AC against that attack, possibly causing it to miss."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/tokens/velvet-early.png"
+			},
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/art/velvet.webp"
+						}
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Lisette \"Velvet\" Vane (Veteran)",
+			"source": "SawtoothGang",
+			"page": 0,
+			"size": [
+				"M"
+			],
+			"type": {
+				"type": "humanoid",
+				"tags": [
+					"dhampir"
+				]
+			},
+			"alignment": [
+				"N",
+				"E"
+			],
+			"ac": [
+				14
+			],
+			"hp": {
+				"average": 66,
+				"formula": "12d8 + 12"
+			},
+			"speed": {
+				"walk": 35,
+				"climb": 35
+			},
+			"initiative": {
+				"advantageMode": "adv"
+			},
+			"str": 8,
+			"dex": 18,
+			"con": 13,
+			"int": 12,
+			"wis": 13,
+			"cha": 18,
+			"save": {
+				"con": "+3",
+				"cha": "+6"
+			},
+			"skill": {
+				"deception": "+8",
+				"insight": "+3",
+				"persuasion": "+6",
+				"sleight of hand": "+6",
+				"stealth": "+6"
+			},
+			"senses": [
+				"Darkvision 60 ft."
+			],
+			"passive": 11,
+			"languages": [
+				"Common",
+				"Elvish",
+				"Thieves' cant"
+			],
+			"cr": "4",
+			"trait": [
+				{
+					"name": "Spider Climb",
+					"entries": [
+						"Velvet can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+					]
+				},
+				{
+					"name": "Readied Magic (Nemesis Sorcery)",
+					"entries": [
+						"When Velvet takes the {@action Ready|XPHB} action to ready a spell or a Hexbolt, she has {@variantrule Advantage|XPHB} on saving throws and ability checks until the start of her next turn, and when the trigger occurs she releases it without using her Reaction (so she still has Shield available). Holding a readied spell requires {@status Concentration|XPHB} as normal."
+					]
+				},
+				{
+					"name": "Quickdraw",
+					"entries": [
+						"Velvet has {@variantrule Advantage|XPHB} on Initiative rolls."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Velvet makes two Hexbolt attacks, or one Hexbolt attack and one Vampiric Bite attack."
+					]
+				},
+				{
+					"name": "Hexbolt",
+					"entries": [
+						"{@atkr r} {@hit 6}, range 120 ft. {@h}9 ({@damage 1d10 + 4}) Necrotic damage."
+					]
+				},
+				{
+					"name": "Vampiric Bite",
+					"entries": [
+						"{@atkr m} {@hit 6}, reach 5 ft. {@h}6 ({@damage 1d4 + 4}) Piercing damage plus 7 ({@damage 2d6}) Necrotic damage, and Velvet regains Hit Points equal to the Necrotic damage dealt."
+					]
+				}
+			],
+			"spellcasting": [
+				{
+					"name": "Spellcasting",
+					"type": "spellcasting",
+					"headerEntries": [
+						"Velvet casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 14}):"
+					],
+					"will": [
+						"{@spell Disguise Self|XPHB}",
+						"{@spell Mage Hand|XPHB}",
+						"{@spell Minor Illusion|XPHB}"
+					],
+					"daily": {
+						"1e": [
+							"{@spell Charm Person|XPHB}",
+							"{@spell Compelled Duel|XPHB}",
+							"{@spell Mirror Image|XPHB}",
+							"{@spell See Invisibility|XPHB}",
+							"{@spell Slow|XPHB}"
+						]
+					},
+					"ability": "cha",
+					"displayAs": "action"
+				}
+			],
+			"bonus": [
+				{
+					"name": "Vanishing Step {@recharge 4}",
+					"entries": [
+						"Velvet teleports up to 30 feet to an unoccupied space she can see."
+					]
+				}
+			],
+			"reaction": [
+				{
+					"name": "Shield",
+					"entries": [
+						"{@actTrigger} Velvet is hit by an attack roll. {@actResponse} A pane of force flares from her wand: she adds 3 to her AC against that attack, possibly causing it to miss."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/tokens/velvet-veteran.png"
+			},
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/art/velvet.webp"
+						}
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Miss Sessa \"Stonecold\" (Early)",
+			"source": "SawtoothGang",
+			"page": 0,
+			"size": [
+				"M"
+			],
+			"type": "monstrosity",
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 15,
+					"from": [
+						"{@item studded leather armor|XPHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 52,
+				"formula": "8d8 + 16"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"initiative": {
+				"proficiency": 1
+			},
+			"str": 10,
+			"dex": 18,
+			"con": 14,
+			"int": 12,
+			"wis": 14,
+			"cha": 13,
+			"save": {
+				"str": "+2",
+				"dex": "+6"
+			},
+			"skill": {
+				"perception": "+4",
+				"stealth": "+8",
+				"survival": "+4"
+			},
+			"senses": [
+				"Darkvision 60 ft."
+			],
+			"passive": 14,
+			"languages": [
+				"Common",
+				"Goblin"
+			],
+			"cr": "2",
+			"trait": [
+				{
+					"name": "Sharpshooter",
+					"entries": [
+						"Sessa's ranged attacks don't have {@variantrule Disadvantage|XPHB} at long range and ignore {@variantrule Cover|XPHB|Half Cover} and {@variantrule Cover|XPHB|Three-Quarters Cover}."
+					]
+				},
+				{
+					"name": "Umbral Sight",
+					"entries": [
+						"While Sessa is in {@variantrule Darkness|XPHB}, she has the {@condition Invisible|XPHB} condition against any creature that relies on Darkvision to see her."
+					]
+				},
+				{
+					"name": "Veiled",
+					"entries": [
+						"Sessa wears a wide-brimmed hat, a veil, and smoked lenses. While veiled, her gaze has no effect and nothing about her looks inhuman."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Longbow",
+					"entries": [
+						"{@atkr r} {@hit 6}, range 150/600 ft. {@h}8 ({@damage 1d8 + 4}) Piercing damage."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Shoot and Fade",
+					"entries": [
+						"If Sessa made a ranged attack this turn from 300 feet or farther away, she takes the {@action Hide|XPHB} action."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/tokens/sessa-early.png"
+			},
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/art/sessa.webp"
+						}
+					}
+				]
+			},
+			"hasFluffImages": true
+		},
+		{
+			"name": "Miss Sessa \"Stonecold\" (Veteran)",
+			"source": "SawtoothGang",
+			"page": 0,
+			"size": [
+				"M"
+			],
+			"type": "monstrosity",
+			"alignment": [
+				"L",
+				"E"
+			],
+			"ac": [
+				{
+					"ac": 16,
+					"from": [
+						"{@item studded leather armor|XPHB}"
+					]
+				}
+			],
+			"hp": {
+				"average": 90,
+				"formula": "12d8 + 36"
+			},
+			"speed": {
+				"walk": 30
+			},
+			"initiative": {
+				"proficiency": 1
+			},
+			"str": 10,
+			"dex": 18,
+			"con": 16,
+			"int": 12,
+			"wis": 14,
+			"cha": 13,
+			"save": {
+				"str": "+2",
+				"dex": "+6"
+			},
+			"skill": {
+				"perception": "+4",
+				"stealth": "+8",
+				"survival": "+4"
+			},
+			"senses": [
+				"Darkvision 60 ft."
+			],
+			"passive": 14,
+			"languages": [
+				"Common",
+				"Goblin"
+			],
+			"cr": "4",
+			"trait": [
+				{
+					"name": "Sharpshooter",
+					"entries": [
+						"Sessa's ranged attacks don't have {@variantrule Disadvantage|XPHB} at long range and ignore {@variantrule Cover|XPHB|Half Cover} and {@variantrule Cover|XPHB|Three-Quarters Cover}."
+					]
+				},
+				{
+					"name": "Umbral Sight",
+					"entries": [
+						"While Sessa is in {@variantrule Darkness|XPHB}, she has the {@condition Invisible|XPHB} condition against any creature that relies on Darkvision to see her."
+					]
+				},
+				{
+					"name": "Veiled",
+					"entries": [
+						"Sessa wears a wide-brimmed hat, a veil, and smoked lenses. While veiled, her gaze has no effect and nothing about her looks inhuman."
+					]
+				}
+			],
+			"action": [
+				{
+					"name": "Multiattack",
+					"entries": [
+						"Sessa makes two Longbow attacks. If she is within 5 feet of an enemy, she can replace one of them with a Snake Hair attack."
+					]
+				},
+				{
+					"name": "Longbow",
+					"entries": [
+						"{@atkr r} {@hit 6}, range 150/600 ft. {@h}8 ({@damage 1d8 + 4}) Piercing damage. Once per turn, the first hit also deals 4 ({@damage 1d8}) Psychic damage (Dreadful Shot)."
+					]
+				},
+				{
+					"name": "Snake Hair",
+					"entries": [
+						"{@atkr m} {@hit 6}, reach 5 ft. {@h}6 ({@damage 1d4 + 4}) Piercing damage plus 7 ({@damage 2d6}) Poison damage."
+					]
+				},
+				{
+					"name": "Stonecold Gaze {@recharge 5}",
+					"entries": [
+						"Sessa lifts her veil. {@actSave con} {@dc 13}, each creature in a 30-foot {@variantrule Cone [Area of Effect]|XPHB|Cone} that can see her. {@actSaveFail} The target has the {@condition Restrained|XPHB} condition as stone creeps over its skin. At the end of its next turn, if it can still see Sessa, it has the {@condition Petrified|XPHB} condition until the end of the fight, or until an ally takes an action to crack the stone free (DC 13 Strength ({@skill Athletics|XPHB}) check). {@actSaveSuccess} No effect. A creature that looks away when she lifts the veil is unaffected, but it has {@variantrule Disadvantage|XPHB} on attack rolls against her until the start of her next turn."
+					]
+				}
+			],
+			"bonus": [
+				{
+					"name": "Shoot and Fade",
+					"entries": [
+						"If Sessa made a ranged attack this turn from 300 feet or farther away, she takes the {@action Hide|XPHB} action."
+					]
+				}
+			],
+			"tokenHref": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/tokens/sessa-veteran.png"
+			},
+			"fluff": {
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://raw.githubusercontent.com/DarikDM/eberron-homebrew/main/sawtooth-gang/art/sessa.webp"
+						}
+					}
+				]
+			},
+			"hasFluffImages": true
+		}
+	]
+}
